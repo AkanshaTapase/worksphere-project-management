@@ -13,4 +13,5 @@ public interface AppUserRepository
     Optional<AppUser> findByEmail(String email);
 
     boolean existsByEmail(String email);
+    boolean existsByEmailAndIdNot(String email, Long id);
 }

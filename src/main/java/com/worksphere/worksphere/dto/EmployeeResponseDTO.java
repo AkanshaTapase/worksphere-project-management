@@ -17,4 +17,8 @@ public class EmployeeResponseDTO {
     private String email;
     private String department;
     private String designation;
+    private boolean active;
+
+    public boolean isActive() { return active; }
+    public void setActive(boolean active) { this.active = active; }
 }
